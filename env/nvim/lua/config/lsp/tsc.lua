@@ -46,7 +46,7 @@ function M.on_attach(client, bufnr)
       },
     })
   end, {
-    buffer = bufnr,
+    buf = bufnr,
     desc = 'Type[S]cript Source Action',
   })
 
@@ -63,7 +63,7 @@ function M.on_attach(client, bufnr)
         end
       end,
     })
-  end, { buffer = bufnr, desc = 'C[a]lls Incoming' })
+  end, { buf = bufnr, desc = 'C[a]lls Incoming' })
 end
 
 return M

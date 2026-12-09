@@ -36,7 +36,7 @@ function M.on_attach(client, bufnr)
   client.server_capabilities.completionProvider.triggerCharacters = trigger_chars
 
   vim.keymap.set('n', 'gas', '<cmd>LspTypescriptSourceAction<cr>', {
-    buffer = bufnr,
+    buf = bufnr,
     desc = 'Type[S]cript Source Action',
   })
 
@@ -53,7 +53,7 @@ function M.on_attach(client, bufnr)
         end
       end,
     })
-  end, { buffer = bufnr, desc = 'C[a]lls Incoming' })
+  end, { buf = bufnr, desc = 'C[a]lls Incoming' })
 end
 
 return M

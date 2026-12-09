@@ -35,7 +35,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
   callback = function(args)
     vim.keymap.set('n', '<leader>lf',
       function() vim.lsp.buf.format({ async = true }) end,
-      { buffer = args.buf, desc = 'LSP format buffer' }
+      { buf = args.buf, desc = 'LSP format buffer' }
     )
 
     local client_id = vim.tbl_get(args, 'data', 'client_id')
@@ -64,18 +64,18 @@ vim.api.nvim_create_autocmd('LspAttach', {
         'i',
         '<C-F>',
         vim.lsp.inline_completion.get,
-        { desc = 'LSP: accept inline completion', buffer = args.buf }
+        { desc = 'LSP: accept inline completion', buf = args.buf }
       )
       vim.keymap.set(
         'i',
         '<C-G>',
         vim.lsp.inline_completion.select,
-        { desc = 'LSP: switch inline completion', buffer = args.buf }
+        { desc = 'LSP: switch inline completion', buf = args.buf }
       )
     end
 
     vim.keymap.set('i', '<C-Space>', function() vim.lsp.completion.get() end, {
-      buffer = args.buf,
+      buf = args.buf,
       desc = 'LSP completion',
     })
   end,

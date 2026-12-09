@@ -1,6 +1,5 @@
 require('nvim-treesitter').install({
   'lua',
-  'diff',
   'javascript',
   'typescript',
   'tsx',
