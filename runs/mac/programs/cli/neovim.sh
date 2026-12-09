@@ -1,9 +1,9 @@
 install_neovim() {
   install_archive_prefix \
     "neovim" \
-    "0.12.6" \
-    "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-macos-arm64.tar.gz" \
-    "1dbd148222b051ba6c307c4d17a318ed083df018a4f6a5a0ce46955ffc9ab87b" \
+    "0.13.0" \
+    "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-macos-arm64.tar.gz" \
+    "e7370c530d093f0e3091fb49a0251f541bfa2dcadc09f39acc78521e0f011c47" \
     "nvim-macos-arm64" \
     "bin/nvim:nvim"
 }
